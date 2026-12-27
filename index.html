@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Damini Parmar - Shopify and WordPress Developer. Explore my web development portfolio.">
+<title>Damini Parmar | Shopify & WordPress Developer</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="navbar">
+<a href="#home" class="logo">DAMINI<span>.</span></a>
+<nav class="nav-links"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact" class="nav-button">Let's Talk ↗</a></nav>
+<button class="menu-toggle" aria-label="Open menu">☰</button>
+</header>
+<main>
+<section class="hero" id="home">
+<div class="hero-content">
+<div class="availability"><span class="status-dot"></span>AVAILABLE FOR OPPORTUNITIES</div>
+<p class="eyebrow">HELLO, I'M DAMINI PARMAR</p>
+<h1>I build digital<br>experiences that<br><span>make an impact.</span></h1>
+<p class="hero-description">Shopify & WordPress Developer with 4.5+ years of experience creating responsive websites and powerful ecommerce experiences.</p>
+<div class="hero-buttons"><a href="#projects" class="primary-button">Explore My Work ↗</a><a href="#contact" class="secondary-button">Contact Me</a></div>
+<div class="hero-location"><span>📍 Mahidpur, Madhya Pradesh, India</span></div>
+</div>
+<div class="hero-art">
+<div class="profile-photo-wrapper"><img src="images/damini-profile.webp" alt="Damini Parmar" class="hero-profile-photo"></div>
+<div class="floating-label label-one">✳ Shopify Developer</div>
+<div class="floating-label label-two">Creative Web Solutions ↗</div>
+</div>
+<div class="hero-bottom"><span>PORTFOLIO 2026</span><span>SCROLL TO EXPLORE ↓</span><span>INDEPENDENT DEVELOPER</span></div>
+</section>
+<section class="stats">
+<div class="stat-item"><h2>41<span>+</span></h2><p>LIVE WEBSITES</p></div>
+<div class="stat-item"><h2>32</h2><p>SHOPIFY STORES</p></div>
+<div class="stat-item"><h2>9</h2><p>WORDPRESS SITES</p></div>
+<div class="stat-item"><h2>4.5<span>+</span></h2><p>YEARS EXPERIENCE</p></div>
+</section>
+<section class="section about" id="about">
+<div class="section-heading"><p class="section-label">01 — ABOUT ME</p><h2>Creating websites<br>with <span>purpose.</span></h2></div>
+<div class="about-content">
+<p>I'm Damini Parmar, a Web Developer specializing in Shopify and WordPress.</p>
+<p>With 4.5+ years of professional experience, I have worked on ecommerce storefronts, custom theme customization, responsive layouts and website integrations for different brands and businesses.</p>
+<p>I enjoy transforming ideas into functional, attractive and user-friendly digital experiences.</p>
+<a href="#contact" class="text-link">Let's work together ↗</a>
+</div>
+</section>
+<section class="section skills" id="skills">
+<p class="section-label">02 — MY EXPERTISE</p><h2>Skills & <span>Technologies.</span></h2>
+<div class="skills-grid">
+<div class="skill-card"><span>01</span><h3>Shopify</h3><p>Liquid, Theme Customization, Custom Sections, Store Launches</p></div>
+<div class="skill-card"><span>02</span><h3>WordPress</h3><p>PHP, Elementor, Theme & Plugin Customization</p></div>
+<div class="skill-card"><span>03</span><h3>Frontend</h3><p>HTML, CSS, JavaScript, Responsive Web Design</p></div>
+<div class="skill-card"><span>04</span><h3>Backend</h3><p>PHP, MySQL, DBMS</p></div>
+<div class="skill-card"><span>05</span><h3>Integrations</h3><p>Payment, Shipping, Analytics & Store Operations</p></div>
+</div>
+</section>
+<section class="section experience" id="experience">
+<p class="section-label">03 — MY JOURNEY</p><h2>Professional <span>Experience.</span></h2>
+<div class="timeline">
+<div class="timeline-item"><div class="timeline-date">03/2025 — PRESENT</div><div class="timeline-content"><h3>Millionskart</h3><p>Shopify Developer · Remote, Chandigarh</p><span>Shopify Store Development & Liquid Theme Customization</span></div></div>
+<div class="timeline-item"><div class="timeline-date">02/2025 — 06/2025</div><div class="timeline-content"><h3>Maria Client</h3><p>Shopify Developer · Canada</p><span>North American Shopify Storefront Development</span></div></div>
+<div class="timeline-item"><div class="timeline-date">02/2025 — 06/2025</div><div class="timeline-content"><h3>Adzee</h3><p>Shopify Developer · Ahmedabad</p><span>Shopify Storefront Development</span></div></div>
+<div class="timeline-item"><div class="timeline-date">08/2023 — 01/2025</div><div class="timeline-content"><h3>LassoART Pvt. Ltd.</h3><p>Shopify Developer · Indore</p><span>Web Applications & Website Customization</span></div></div>
+<div class="timeline-item"><div class="timeline-date">07/2022 — 06/2023</div><div class="timeline-content"><h3>TechSimba Pvt. Ltd.</h3><p>PHP WordPress Developer · Indore</p><span>WordPress Plugins, PHP & Website Customization</span></div></div>
+</div>
+</section>
+<!-- PROJECTS SECTION -->
+<section class="section projects" id="projects"></section>
+<style>
+.pj-filters{display:flex;gap:10px;flex-wrap:wrap;margin:30px 0}
+.pj-filters button{font:inherit;font-size:13px;padding:10px 22px;border-radius:40px;border:1px solid var(--border);background:none;color:var(--white);cursor:pointer}
+.pj-filters button.on{background:var(--accent);color:#111;border-color:var(--accent)}
+.pj-row{overflow:hidden;padding:10px 0}
+.pj-track{display:flex;width:max-content;animation:slide linear infinite}
+.pj-row:nth-child(2) .pj-track{animation-direction:reverse}
+.pj-row:hover .pj-track,.pj-row:focus-within .pj-track{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(-50%)}}
+.pj-card{width:min(420px,78vw);margin-right:20px;flex:none;border:1px solid var(--border);border-radius:14px;overflow:hidden;background:var(--surface);transition:border-color .3s}
+.pj-card:hover{border-color:var(--accent)}
+.pj-bar{display:flex;justify-content:space-between;gap:10px;padding:11px 15px;font-size:12px}
+.pj-bar a{color:var(--accent);font-weight:700;white-space:nowrap}
+.pj-screen{display:block;height:300px;overflow:hidden;background:#222}
+.pj-screen img{display:block;width:100%;transition:transform 1.2s ease-out}
+.rise{animation:up .8s ease backwards}
+@keyframes up{from{opacity:0;translate:0 45px}}
+.hero-content>*{animation:up .8s ease backwards}
+.floating-label{animation:float 4s ease-in-out infinite}
+@keyframes float{50%{translate:0 -12px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.pj-row{overflow-x:auto}}
+</style>
+<script>
+{
+/* Website list: yahan add/remove karo */
+const SITES = /*LIST*/[["peeperly.in","Shopify"],["millioncases.com","Shopify"],["alphacases.in","Shopify"],
+["getmohar.com","Shopify"],["getmohar.in","Shopify"],["millioncases.in","Shopify"],
+["boldacc.co","Shopify"],["aulumu.in","Shopify"],["thegadgetsmink.com","Shopify"],["lekeindia.com","Shopify"],["www.casedekho.com","Shopify"],["korrelseeds.com","Shopify"],["saloniq.ca","Shopify"],["tfusion-supply.com","Shopify"],["yoski.in","Shopify"],["urbanezy.com","Shopify"],["charactr.co.in","Shopify"],["softlenses.in","Shopify"],["clothwik.shop","Shopify"],["prettyplz.in","Shopify"],["thegfp.com","WordPress"],["www.studyhkila.edu.hk","WordPress"],["ctngroup.com","WordPress"],["pgs-log.com","WordPress"],["tmisrlspecialnetwork.biz","WordPress"],["techsimba.co","WordPress"],["www.bellurbis.com","WordPress"]]/*END*/;
+
+const $ = (s, el = document) => el.querySelector(s);
+const label = host => host.replace("www.", "");
+
+
+// ===== Mobile menu =====
+const toggle = $(".menu-toggle"), nav = $(".nav-links");
+if (toggle) toggle.onclick = () => nav.classList.toggle("open");
+nav?.addEventListener("click", e => e.target.tagName === "A" && nav.classList.remove("open"));
+
+// Wix hatane ke baad count 42 se 41
+document.querySelectorAll(".stat-item h2").forEach(h => {
+  if (h.firstChild.textContent.trim() === "42") h.firstChild.textContent = "41";
+});
+
+// ===== Projects: auto slider =====
+$("#projects").innerHTML = `
+  <p class="section-label">04 — SELECTED PROJECTS</p>
+  <h2>Things I've <span>built.</span></h2>
+  <div class="pj-filters"></div>
+  <div class="pj"><div class="pj-row"></div><div class="pj-row"></div></div>`;
+
+function card(host, platform) {
+  const el = document.createElement("article");
+  el.className = "pj-card";
+  el.innerHTML = `<div class="pj-bar"><span>${label(host)} · ${platform}</span><a href="https://${host}" target="_blank" rel="noopener">Visit ↗</a></div><a class="pj-screen" href="https://${host}" target="_blank" rel="noopener"><img alt="${label(host)} website"></a>`;
+  const screen = $(".pj-screen", el), img = $("img", el);
+  const auto = `https://s0.wp.com/mshots/v1/${encodeURIComponent("https://" + host)}?w=1200&h=2400`;
+  let useAuto = false, tries = 0;
+  img.onload = () => {
+    if (useAuto && img.naturalWidth <= 400 && tries < 6) setTimeout(() => (img.src = `${auto}&r=${++tries}`), 4000);
+  };
+  img.onerror = () => { if (!useAuto) { useAuto = true; img.src = auto; } };
+  img.loading = "lazy";
+  img.src = `images/projects/${host}.jpg`;
+  // cursor aate hi website upar se neeche scroll, scrollbar ke bina
+  el.onmouseenter = () => {
+    const distance = Math.max(img.offsetHeight - screen.offsetHeight, 0);
+    img.style.transition = `transform ${distance / 450 + 1}s linear`;
+    img.style.transform = `translateY(-${distance}px)`;
+  };
+  el.onmouseleave = () => {
+    img.style.transition = "transform 1.2s ease-out";
+    img.style.transform = "";
+  };
+  return el;
+}
+
+function render(type) {
+  const items = SITES.filter(s => type === "All" || s[1] === type);
+  const half = Math.ceil(items.length / 2);
+  document.querySelectorAll(".pj-row").forEach((row, r) => {
+    const group = items.slice(r * half, (r + 1) * half);
+    const track = document.createElement("div");
+    track.className = "pj-track";
+    track.style.animationDuration = group.length * 6 + "s"; // chhota number = tez slide
+    [...group, ...group].forEach(s => track.appendChild(card(...s)));
+    row.replaceChildren(track);
+  });
+}
+
+["All", "Shopify", "WordPress"].forEach(type => {
+  const b = document.createElement("button");
+  b.textContent = type;
+  if (type === "All") b.className = "on";
+  b.onclick = () => {
+    document.querySelectorAll(".pj-filters button").forEach(x => x.classList.toggle("on", x === b));
+    render(type);
+  };
+  $(".pj-filters").appendChild(b);
+});
+render("All");
+console.log("SLIDER LOADED");
+
+// ===== Scroll animation =====
+const io = new IntersectionObserver(entries => entries.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add("rise"); io.unobserve(e.target); }
+}), { threshold: .1 });
+document.querySelectorAll(".section h2, .skill-card, .timeline-item, .education-card, .pj").forEach(el => io.observe(el));
+}
+</script>
+<section class="section education">
+<p class="section-label">05 — EDUCATION</p><h2>My <span>Background.</span></h2>
+<div class="education-card"><div><h3>B.Tech — Computer Science</h3><p>Shri Guru Sandipani Institute of Technology & Science, Ujjain</p></div><span>2018 — 2020</span></div>
+<div class="education-card"><div><h3>Web Development Training</h3><p>Internshala</p></div><span>2022</span></div>
+<div class="education-card"><div><h3>Web Development</h3><p>Manal Softech, Ujjain</p></div><span>2022</span></div>
+</section>
+<section class="section contact" id="contact">
+<p class="section-label">06 — CONTACT ME</p><h2>Let's build<br>something <span>great.</span></h2>
+<p>Have a project or opportunity in mind? Let's connect.</p>
+<a href="mailto:daminip073@gmail.com" class="primary-button">Email Me ↗</a>
+<div class="social-links"><a href="https://www.instagram.com/damini_parmar073/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a></div>
+</section>
+</main>
+<footer><a href="#home" class="logo">DAMINI<span>.</span></a><p>Designed & Developed by Damini Parmar © 2026</p><a href="#home">Back to top ↑</a></footer>
+<!-- FONT + CURSOR TRACKER -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--font-heading:'Playfair Display',serif;--font-body:'Poppins',sans-serif}
+.hero h1 span,.section h2 span{font-style:italic}
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.hero h1{letter-spacing:-.01em;line-height:1.12;font-size:clamp(38px,4.8vw,72px)}
+.section h2{letter-spacing:-.01em}
+.contact h2{font-size:clamp(44px,7vw,92px)}
+.hero-description,.about-content p{color:#b5b5b0}
+.profile-photo-wrapper{transition:transform .25s ease-out}
+.hero-profile-photo{transition:translate .25s ease-out}
+</style>
+<script>
+{
+  const box = document.querySelector(".profile-photo-wrapper");
+  const photo = document.querySelector(".hero-profile-photo");
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // images/look/ mein ye 5 photos hon to chehra cursor ki taraf "dekhega"
+  const names = ["center", "left", "right", "up", "down"];
+  const frames = {};
+  Promise.all(names.map(n => new Promise((ok, no) => {
+    const i = new Image();
+    i.onload = () => { frames[n] = i.src; ok(); };
+    i.onerror = no;
+    i.src = `images/look/${n}.webp`;
+  }))).then(() => (photo.src = frames.center)).catch(() => {});
+
+  if (!calm) addEventListener("pointermove", e => {
+    const r = box.getBoundingClientRect();
+    const x = Math.max(-1, Math.min(1, (e.clientX - r.left - r.width / 2) / (innerWidth / 2)));
+    const y = Math.max(-1, Math.min(1, (e.clientY - r.top - r.height / 2) / (innerHeight / 2)));
+
+    // 3D tilt: ek photo ke saath bhi chalta hai
+    box.style.transform = `perspective(900px) rotateY(${x * 12}deg) rotateX(${-y * 9}deg)`;
+    photo.style.translate = `${x * 8}px ${y * 8}px`;
+
+    if (frames.center) {
+      let dir = "center";
+      if (Math.abs(x) > .2 || Math.abs(y) > .25)
+        dir = Math.abs(x) > Math.abs(y) ? (x < 0 ? "left" : "right") : (y < 0 ? "up" : "down");
+      if (photo.dataset.dir !== dir) { photo.dataset.dir = dir; photo.src = frames[dir]; }
+    }
+  });
+}
+</script>
+<!-- 3D BOXES -->
+<style>
+.stats,.skills-grid{perspective:1100px}
+.stats{gap:18px}
+.d3{position:relative;overflow:hidden;border:1px solid var(--border)!important;border-radius:22px;background:linear-gradient(145deg,#232323,#141414);box-shadow:0 18px 40px #0008;transform-style:preserve-3d;opacity:0;translate:0 60px;rotate:x -55deg;transition:opacity .7s,translate .8s cubic-bezier(.2,.8,.2,1),rotate .8s cubic-bezier(.2,.8,.2,1),transform .15s,border-color .3s,box-shadow .3s}
+.d3.in{opacity:1;translate:0 0;rotate:x 0deg}
+.d3:hover{border-color:var(--accent)!important;box-shadow:0 30px 60px #000a,0 0 35px #d9ff6926;background:linear-gradient(145deg,#283020,#161616)}
+.d3::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),#d9ff6933,transparent 55%)}
+.d3:hover::after{opacity:1}
+.stat-item.d3{padding:30px 10px}
+.skills-grid{grid-template-columns:repeat(6,1fr);gap:18px}
+.skill-card{grid-column:span 2}
+.skill-card:nth-child(n+4){grid-column:span 3}
+.skill-card>span{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--accent);color:#111;font-weight:700;box-shadow:0 10px 20px #d9ff6930;transition:translate .3s,rotate .6s}
+.skill-card:hover>span{translate:0 -6px;rotate:y 360deg}
+@media(max-width:700px){.skills-grid{grid-template-columns:1fr}.skill-card,.skill-card:nth-child(n+4){grid-column:auto}}
+@media(prefers-reduced-motion:reduce){.d3{transition:none;opacity:1;translate:none;rotate:none}}
+.d3.rise{animation:none}
+</style>
+<script>
+{
+  const boxes = document.querySelectorAll(".stat-item, .skill-card");
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const seen = new IntersectionObserver(list => list.forEach(e => {
+    if (!e.isIntersecting) return;
+    e.target.classList.add("in");
+    seen.unobserve(e.target);
+  }), { threshold: .2 });
+
+  boxes.forEach((box, i) => {
+    box.classList.remove("rise", "reveal");
+    box.classList.add("d3");
+    box.style.transitionDelay = `${(i % 5) * 90}ms, ${(i % 5) * 90}ms, ${(i % 5) * 90}ms, 0s, 0s, 0s`;
+    seen.observe(box);
+    if (calm) return;
+    // cursor ke hisaab se 3D tilt aur roshni
+    box.addEventListener("pointermove", e => {
+      const r = box.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+      box.style.transform = `rotateY(${(x - .5) * 18}deg) rotateX(${(.5 - y) * 18}deg) scale(1.03)`;
+      box.style.setProperty("--mx", x * 100 + "%");
+      box.style.setProperty("--my", y * 100 + "%");
+    });
+    box.addEventListener("pointerleave", () => (box.style.transform = ""));
+  });
+  // purana reveal animation in boxes par na chale
+  addEventListener("load", () => boxes.forEach(b => b.classList.remove("rise")));
+}
+</script>
+<!-- ABOUT 3D -->
+<style>
+.about{perspective:1200px;align-items:center}
+.about .section-heading,.about-content{transition:opacity .8s,translate 1s cubic-bezier(.2,.8,.2,1),rotate 1s cubic-bezier(.2,.8,.2,1),transform .15s}
+.about .section-heading.wait{opacity:0;translate:-80px 0;rotate:y 45deg}
+.about-content.wait{opacity:0;translate:80px 0;rotate:y -45deg}
+.about-content{position:relative;padding:42px 38px;border:1px solid var(--border);border-radius:26px;background:linear-gradient(145deg,#232323,#131313);box-shadow:0 30px 60px #0009}
+.about-content:hover{border-color:var(--accent)}
+.about-content>*{transition:opacity .7s,translate .7s}
+.about-content.wait>*{opacity:0;translate:0 24px}
+.about-content>:nth-child(2){transition-delay:.3s}
+.about-content>:nth-child(3){transition-delay:.45s}
+.about-content>:nth-child(4){transition-delay:.6s}
+.cube{width:90px;height:90px;margin-top:60px;margin-left:30px;position:relative;transform-style:preserve-3d;animation:spin 12s linear infinite}
+.cube i{position:absolute;inset:0;display:grid;place-items:center;border:1px solid var(--accent);background:#d9ff6914;color:var(--accent);font:700 22px var(--font-body)}
+@keyframes spin{from{transform:rotateX(-20deg) rotateY(0)}to{transform:rotateX(-20deg) rotateY(360deg)}}
+@media(max-width:700px){.about-content{padding:28px 22px}.cube{display:none}}
+</style>
+<script>
+{
+  const about = document.querySelector(".about");
+  const parts = about.querySelectorAll(".section-heading, .about-content");
+  const card = about.querySelector(".about-content");
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // ghoomta hua 3D cube
+  const faces = [["</>", "rotateY(0deg)"], ["{ }", "rotateY(90deg)"], ["CSS", "rotateY(180deg)"],
+    ["JS", "rotateY(-90deg)"], ["", "rotateX(90deg)"], ["", "rotateX(-90deg)"]];
+  const cube = document.createElement("div");
+  cube.className = "cube";
+  faces.forEach(([text, turn]) => {
+    const face = document.createElement("i");
+    face.textContent = text;
+    face.style.transform = `${turn} translateZ(45px)`;
+    cube.appendChild(face);
+  });
+  about.querySelector(".section-heading").appendChild(cube);
+
+  if (!calm) {
+    parts.forEach(el => el.classList.add("wait"));
+    const seen = new IntersectionObserver(list => {
+      if (!list[0].isIntersecting) return;
+      parts.forEach(el => el.classList.remove("wait"));
+      seen.disconnect();
+    }, { threshold: .2 });
+    seen.observe(about);
+
+    card.addEventListener("pointermove", e => {
+      const r = card.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+      card.style.transform = `rotateY(${x * 12}deg) rotateX(${-y * 12}deg)`;
+    });
+    card.addEventListener("pointerleave", () => (card.style.transform = ""));
+  }
+}
+</script>
+<!-- ROLLING NUMBERS -->
+<style>
+.odo{display:inline-flex;vertical-align:top;height:1.2em;line-height:1.2em;overflow:hidden;font-variant-numeric:lining-nums tabular-nums}
+.odo i,.odo em{display:block;font-style:normal}
+.stat-item h2>span{vertical-align:top}
+</style>
+<script>
+document.querySelectorAll(".stat-item").forEach(box => {
+  const text = box.querySelector("h2").firstChild;
+  const odo = document.createElement("b");
+  odo.className = "odo";
+  const reels = [];
+  [...text.textContent.trim()].forEach(ch => {
+    const col = document.createElement("i");
+    if (/\d/.test(ch)) {
+      // 0 se 9 ke do chakkar, phir asli digit par rukega
+      const nums = [...Array(20).keys()].map(n => n % 10);
+      for (let n = 0; n <= +ch; n++) nums.push(n);
+      col.innerHTML = nums.map(n => `<em>${n}</em>`).join("");
+      reels.push([col, nums.length - 1]);
+    } else col.textContent = ch;
+    odo.appendChild(col);
+  });
+  text.replaceWith(odo);
+
+  function roll() {
+    reels.forEach(([col]) => { col.style.transition = "none"; col.style.transform = "translateY(0)"; });
+    void odo.offsetHeight; // reset lagu karne ke liye
+    reels.forEach(([col, last], i) => {
+      col.style.transition = `transform ${2.2 + i * .5}s cubic-bezier(.15,.7,.2,1)`;
+      col.style.transform = `translateY(-${last * 1.2}em)`;
+    });
+  }
+  new IntersectionObserver(([e]) => e.isIntersecting && roll(), { threshold: .6 }).observe(box);
+  box.addEventListener("mouseenter", roll);
+});
+</script>
+</body>
+</html>

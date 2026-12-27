@@ -1,0 +1,36 @@
+.pj-filters { display: flex; gap: 10px; flex-wrap: wrap; margin: 30px 0; }
+.pj-filters button { font: inherit; font-size: 13px; padding: 10px 22px; border-radius: 40px; border: 1px solid var(--border); background: none; color: var(--white); cursor: pointer; }
+.pj-filters button.on { background: var(--accent); color: #111; border-color: var(--accent); }
+
+.pj { display: grid; grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr); gap: 24px; height: min(720px, 80vh); }
+.pj-stage { display: flex; flex-direction: column; min-height: 0; border: 1px solid var(--border); border-radius: 16px; overflow: hidden; background: var(--surface); box-shadow: 0 30px 80px #d9ff6914; }
+.pj-bar { display: flex; align-items: center; gap: 7px; padding: 12px 16px; font-size: 12px; }
+.pj-bar i { width: 9px; height: 9px; border-radius: 50%; background: #555; }
+.pj-url { flex: 1; margin-left: 10px; color: var(--muted); overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.pj-visit { color: var(--accent); font-weight: 700; white-space: nowrap; }
+.pj-screen { flex: 1; min-height: 0; overflow-y: auto; }
+.pj-screen img { display: block; width: 100%; opacity: 0; scale: 1.03; transition: opacity .6s, scale .6s; }
+.pj-screen img.ready { opacity: 1; scale: 1; }
+
+.pj-list { list-style: none; overflow-y: auto; min-height: 0; }
+.pj-list li { animation: pj-in .4s backwards; }
+.pj-list button { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 10px; text-align: left; padding: 15px 12px; background: none; border: 0; border-bottom: 1px solid var(--border); color: var(--white); cursor: pointer; font: inherit; transition: padding .3s, color .3s; }
+.pj-list b { font-family: var(--font-heading); font-weight: 500; overflow-wrap: anywhere; }
+.pj-list small { color: var(--muted); font-size: 10px; }
+.pj-list button:hover { padding-left: 22px; color: var(--accent); }
+.pj-list button.on { background: var(--accent); color: #111; border-radius: 8px; }
+.pj-list .on small { color: #111; }
+@keyframes pj-in { from { opacity: 0; translate: 30px 0; } }
+
+.rise { animation: up .8s ease backwards; }
+@keyframes up { from { opacity: 0; translate: 0 45px; } }
+.hero-content > * { animation: up .8s ease backwards; }
+.floating-label { animation: float 4s ease-in-out infinite; }
+@keyframes float { 50% { translate: 0 -12px; } }
+
+@media (max-width: 800px) {
+  .pj { grid-template-columns: 1fr; height: auto; }
+  .pj-stage { height: 65vh; }
+  .pj-list { max-height: 320px; }
+}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
